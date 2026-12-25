@@ -1,0 +1,105 @@
+{
+ "title": "Venture",
+ "subtitle": "Navy Pinstripe \u00b7 25 Dec",
+ "ratio": "0.5625",
+ "groups": {
+  "live": "Live \u00b7 25 Dec",
+  "next": "Scheduled"
+ },
+ "order": [
+  "live",
+  "next"
+ ],
+ "items": [
+  {
+   "title": "Roadside",
+   "tag": "V1",
+   "meta": [
+    "Navy Pinstripe"
+   ],
+   "short": "V1",
+   "id": "v1",
+   "group": "live",
+   "kind": "video",
+   "dur": 9.64,
+   "audio": true,
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "title": "Two ways",
+   "tag": "V2",
+   "meta": [
+    "Navy Pinstripe"
+   ],
+   "short": "V2",
+   "id": "v2",
+   "group": "live",
+   "kind": "video",
+   "dur": 9.6,
+   "audio": true,
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "title": "Alpine",
+   "tag": "V3",
+   "meta": [
+    "Navy Pinstripe"
+   ],
+   "short": "V3",
+   "id": "v3",
+   "group": "live",
+   "kind": "video",
+   "dur": 8.0,
+   "audio": true,
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "title": "Two fits",
+   "tag": "M1",
+   "meta": [
+    "Navy Pinstripe"
+   ],
+   "short": "M1",
+   "id": "m1",
+   "group": "live",
+   "kind": "video",
+   "dur": 10.05,
+   "audio": true,
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "title": "Price",
+   "tag": "M2",
+   "meta": [
+    "Navy Pinstripe"
+   ],
+   "short": "M2",
+   "id": "m2",
+   "group": "live",
+   "kind": "video",
+   "dur": 10.05,
+   "audio": true,
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "title": "Walking Reel",
+   "tag": "26 Dec",
+   "meta": [
+    "Navy Pinstripe"
+   ],
+   "short": "W",
+   "id": "walk-r3",
+   "group": "next",
+   "kind": "video",
+   "dur": 10.2,
+   "audio": true,
+   "w": 720,
+   "h": 1280
+  }
+ ]
+}
